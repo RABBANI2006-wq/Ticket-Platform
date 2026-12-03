@@ -1,0 +1,20 @@
+{
+  "name": "ticket-platform-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node start.js",
+    "start": "node start.js",
+    "seed": "node seed.js",
+    "test": "node --test tests/*.test.js",
+    "demo": "node -e \"import('./demo.js').then(m=>m.startDemo())\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.7.0"
+  }
+}
